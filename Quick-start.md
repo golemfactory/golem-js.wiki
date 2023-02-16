@@ -1,5 +1,17 @@
-Quick start
+# Quick start
 
+## Install SDK
+
+```
+$ npx run create-golem-tasks-app
+$ cd myapp
+$ npm run start-golem-node
+
+```
+
+## Simple logic
+
+File src/demo-sum100.mjs
 
 ```js
 import dispatcher from '@golem-tasks';
@@ -20,5 +32,18 @@ dispatcher({
 }).then((sum100) => console.log('\sum{i=0}{100}{i*2} = ', sum100));
 
 ```
+
+## Run on local machine
+
+```
+npm run run-tasks demo-sum100.mjs --budget 10GLM --backend local
+```
+
+## Run on golem
+
+```
+npm run run-tasks demo-sum100.mjs --budget 10GLM --backend golem-testnet
+```
+
 
 
