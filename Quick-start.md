@@ -42,7 +42,7 @@ npm run run-tasks demo-sum100.mjs --budget 10GLM --backend local
 ## Run on golem
 
 ```
-npm run run-tasks demo-sum100.mjs --budget 10GLM --backend golem-testnet
+npm run run-tasks src/demo-sum100.mjs --budget 10GLM --backend golem-testnet
 ```
 
 
