@@ -14,7 +14,7 @@ $ npm run start-golem-node
 File src/demo-sum100.mjs
 
 ```js
-import dispatcher from '@golem-tasks';
+import dispatcher from '@golem-sdk/tasks';
 
 dispatcher({
    spliter: async (ctx) => {
