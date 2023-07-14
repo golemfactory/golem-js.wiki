@@ -5,7 +5,12 @@ $ npm init
 
 $ npm i --save-dev @golem-sdk/rest-server
 
+...
+$ npx rest-server start
+$ npx rest-server check
+
 ```
+
 
 in package.json
 
