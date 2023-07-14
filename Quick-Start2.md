@@ -14,11 +14,14 @@ $ npx rest-server check
 
 in package.json
 
-```
-{...
+```js
+{
+// ....
  "scripts": {
     "golem:start": "rest-server start",
     "app:run": "node main.mjs",
+  }
+// ...
 }
 ```
 
