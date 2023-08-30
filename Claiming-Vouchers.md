@@ -34,4 +34,6 @@ To claim the voucher, please reach out to [airdrop@golem.network](mailto:airdrop
 
 You will be provided with tokens that you can use to develop your project on Golem using Polygon main network and leverage the power of the Providers.
 
-As a Creator, you can unleash your creativity with Golem. We're looking forward to learning about your project. In case you face any difficulties, please [reach out for help](Home#-getting-help). You will get all the assistance you need directly from our team and the community.
+As a Creator, you can unleash your creativity with Golem. With your tokens in the wallet, tap into the strength of Golem on the Polygon main network. Build, innovate, and launch. If questions arise, our team and the Golem community [are here to guide](Home#-getting-help). Let's get started!
+
+**We're looking forward to learning about your project!**
