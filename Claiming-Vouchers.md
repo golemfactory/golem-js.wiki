@@ -6,7 +6,7 @@ This page explains the process of claiming the voucher, along with important inf
 
 You can follow the instructions provided in the [official handbook section](https://handbook.golem.network/Requestor-tutorials/flash-tutorial-of-Requestor-development#running-the-yagna-daemon) to achieve this.
 
-## IMPORTANT
+## ⚠ IMPORTANT
 
 > Once you join as a Requestor, you will be given a "technical" address like `0x46b10a05c37...` automatically.
 >
@@ -25,7 +25,7 @@ To claim the voucher, please reach out to [airdrop@golem.network](mailto:airdrop
 * the **8-character code** from the voucher
 * and **your Requestor address** to which the tokens should be sent (`yagna id list`).
 
-## IMPORTANT
+## ⚠ IMPORTANT
 
 > * You should send only the address which is used by your Requestor node.
 > * **DO NOT SEND** addresses which belong to crypto-exchanges, as the tokens from the voucher should be used only for running your project on Golem. 
