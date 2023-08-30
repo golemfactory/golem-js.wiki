@@ -23,4 +23,4 @@ You have few options available, pick the one which suits you best!
 
 # 🎫 Received a voucher on a meet-up or a conference?
 
-Head on to [the dedicated page](Claiming-Vouchers.md) to learn about the claiming process, and get your voucher processed. Looking forward to hearing about your project!
+Head on to [the dedicated page](Claiming-Vouchers) to learn about the claiming process, and get your voucher processed. Looking forward to hearing about your project!
