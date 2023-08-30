@@ -1,4 +1,6 @@
-It's awesome that you're here! This page explains the process of claiming the voucher, along with important information and prerequisites. **Please read this page carefully**.
+It's awesome that you're here!
+
+This page explains the process of claiming the voucher, along with important information and prerequisites. **Please read this page carefully**.
 
 # Step 1: Join the network as a Requestor
 
