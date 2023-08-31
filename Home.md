@@ -21,6 +21,6 @@ You have few options available, pick the one which suits you best!
 1. [Start a new discussion](https://github.com/golemfactory/golem-js/discussions) in the repository
 2. [Join our public discord](https://chat.golem.network/) and reach us on the `#js-discussion` channel
 
-# 🎫 Received a voucher on a meet-up or a conference?
+# 🎫 Received a voucher on a meetup or a conference?
 
 Head on to [the dedicated page](Claiming-Vouchers) to learn about the claiming process, and get your voucher processed. Looking forward to hearing about your project!
