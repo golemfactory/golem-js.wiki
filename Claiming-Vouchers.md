@@ -2,6 +2,10 @@ It's awesome that you're here!
 
 This page explains the process of claiming the voucher, along with important information and prerequisites. **Please read this page carefully**.
 
+## ⚠ Terms and conditions
+
+Please read and accept the [Terms and Conditions for Golem Vouchers](Golem-TnC-for-vouchers.pdf) before you continue claiming your voucher. Continuing means that you have read and accepted the terms & conditions.
+
 # Step 1: Join the network as a Requestor
 
 You can follow the instructions provided in the [official handbook section](https://handbook.golem.network/requestor-tutorials/flash-tutorial-of-requestor-development#running-the-yagna-daemon) to achieve this.
