@@ -4,7 +4,7 @@ This page explains the process of claiming the voucher, along with important inf
 
 ## ⚠ Terms and conditions
 
-Please read and accept the [Terms and Conditions for Golem Vouchers](Golem-TnC-for-vouchers.pdf) before you continue claiming your voucher. Continuing means that you have read and accepted the terms & conditions.
+Please read and accept the [Terms and Conditions for Golem Vouchers](GLM-Vouchers-Terms-and-Conditions) before you continue claiming your voucher. Continuing means that you have read and accepted the terms & conditions.
 
 # Step 1: Join the network as a Requestor
 
